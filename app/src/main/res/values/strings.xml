@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Cookie Me</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="haveAcc">Already have an account?<font color="#A855F7">  Login</font></string>
+    <string name="NotHaveAccText">New User?<font color="#A855F7">  Sign In</font></string>
+
+    <string name="adminText">admin?<font color="#A855F7">  Login</font></string>
+
+    <string name="default_web_client_id">872695005644-p3rkl9c1uc4d5glohpkahqusfufhpt1c.apps.googleusercontent.com</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingVertical="@dimen/_6sdp"
+    android:paddingHorizontal="@dimen/_4sdp">
+
+    <View
+        android:layout_width="@dimen/_6sdp"
+        android:layout_height="@dimen/_6sdp"
+        android:layout_marginEnd="@dimen/_12sdp"
+        android:background="@drawable/shape_step_circle"
+        android:backgroundTint="#A678FF" />
+
+    <TextView
+        android:id="@+id/txtIngredientName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="sans-serif-medium"
+        android:text="2 Large Organic Eggs"
+        android:textColor="#E0FFFFFF"
+        android:textSize="@dimen/_11ssp"
+        tools:ignore="HardcodedText" />
+
+</LinearLayout>
