@@ -83,7 +83,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="TOP UP"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     android:textSize="@dimen/_9ssp"
                     android:textStyle="bold"
                     tools:ignore="HardcodedText" />
@@ -135,7 +135,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/_4sdp"
                     android:letterSpacing="0.1"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     android:textSize="@dimen/_9ssp"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -170,7 +170,7 @@
                     android:layout_width="@dimen/_20sdp"
                     android:layout_height="@dimen/_20sdp"
                     android:src="@drawable/ic_favorite"
-                    app:tint="#A678FF"
+                    app:tint="#FFB900"
                     tools:ignore="ContentDescription" />
 
                 <TextView
@@ -188,7 +188,7 @@
                     android:layout_height="@dimen/_15sdp"
                     android:importantForAccessibility="no"
                     android:src="@drawable/ic_right_arrow"
-                    app:tint="#A855F7" />
+                    app:tint="#FFB900" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -210,7 +210,7 @@
                     android:layout_width="@dimen/_20sdp"
                     android:layout_height="@dimen/_20sdp"
                     android:src="@drawable/ic_phone_24"
-                    app:tint="#A678FF"
+                    app:tint="#FFB900"
                     tools:ignore="ContentDescription" />
 
                 <TextView
@@ -227,7 +227,7 @@
                     android:layout_width="@dimen/_15sdp"
                     android:layout_height="@dimen/_15sdp"
                     android:src="@drawable/ic_right_arrow"
-                    app:tint="#A855F7"
+                    app:tint="#FFB900"
                     tools:ignore="ContentDescription" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
@@ -251,7 +251,7 @@
                     android:layout_height="@dimen/_20sdp"
                     android:importantForAccessibility="no"
                     android:src="@drawable/ic_info_24"
-                    app:tint="#A678FF"
+                    app:tint="#FFB900"
                     tools:ignore="ContentDescription" />
 
                 <TextView
@@ -268,7 +268,7 @@
                     android:layout_width="@dimen/_15sdp"
                     android:layout_height="@dimen/_15sdp"
                     android:src="@drawable/ic_right_arrow"
-                    app:tint="#A855F7"
+                    app:tint="#FFB900"
                     tools:ignore="ContentDescription" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
@@ -291,7 +291,7 @@
                     android:layout_width="@dimen/_20sdp"
                     android:layout_height="@dimen/_20sdp"
                     android:src="@drawable/ic_privacy_tip_24"
-                    app:tint="#A678FF"
+                    app:tint="#FFB900"
                     tools:ignore="ContentDescription" />
 
                 <TextView
@@ -308,7 +308,7 @@
                     android:layout_width="@dimen/_15sdp"
                     android:layout_height="@dimen/_15sdp"
                     android:src="@drawable/ic_right_arrow"
-                    app:tint="#A855F7"
+                    app:tint="#FFB900"
                     tools:ignore="ContentDescription" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>

@@ -10,7 +10,7 @@
     app:cardBackgroundColor="#151515"
     app:cardCornerRadius="18dp"
     app:cardElevation="0dp"
-    app:rippleColor="#26A855F7">
+    app:rippleColor="#26FFB900">
 
     <RelativeLayout
         android:layout_width="match_parent"
@@ -45,7 +45,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:background="@drawable/bg_pack_card"
-                    android:backgroundTint="#A855F7"
+                    android:backgroundTint="#FFB900"
                     android:paddingHorizontal="8dp"
                     android:paddingVertical="2dp"
                     android:text="UNLOCKED"
@@ -60,7 +60,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="10dp"
                     android:text="45 MINS"
-                    android:textColor="#A855F7"
+                    android:textColor="#FFB900"
                     android:textSize="11sp"
                     android:textStyle="bold"
                     tools:ignore="HardcodedText" />
@@ -87,7 +87,7 @@
             android:layout_alignParentEnd="true"
             android:layout_centerVertical="true"
             android:src="@drawable/ic_right_arrow"
-            app:tint="#A855F7"
+            app:tint="#FFB900"
             tools:ignore="ContentDescription" />
 
     </RelativeLayout>

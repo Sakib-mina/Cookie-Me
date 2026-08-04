@@ -54,7 +54,8 @@ class StoreFragment : Fragment() {
                     Toast.makeText(context, "Purchase Cancelled", Toast.LENGTH_SHORT).show()
                 }
             }
-            .enablePendingPurchases()
+            .enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
+            .enableAutoServiceReconnection()
             .build()
 
         connectToGooglePlay()
@@ -70,7 +71,7 @@ class StoreFragment : Fragment() {
                 }
             }
             override fun onBillingServiceDisconnected() {
-                connectToGooglePlay()
+                Log.w("Billing", "Billing service disconnected")
             }
         })
     }
@@ -106,7 +107,8 @@ class StoreFragment : Fragment() {
 
         val params = QueryProductDetailsParams.newBuilder().setProductList(productList).build()
 
-        billingClient.queryProductDetailsAsync(params) { billingResult, productDetailsList ->
+        billingClient.queryProductDetailsAsync(params) { billingResult, queryProductDetailsResult ->
+            val productDetailsList = queryProductDetailsResult.productDetailsList
             activity?.runOnUiThread {
                 if (billingResult.responseCode == BillingClient.BillingResponseCode.OK && productDetailsList.isNotEmpty()) {
                     val billingFlowParams = BillingFlowParams.newBuilder()

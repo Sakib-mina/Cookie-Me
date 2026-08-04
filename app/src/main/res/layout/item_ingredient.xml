@@ -13,7 +13,7 @@
         android:layout_height="@dimen/_6sdp"
         android:layout_marginEnd="@dimen/_12sdp"
         android:background="@drawable/shape_step_circle"
-        android:backgroundTint="#A678FF" />
+        android:backgroundTint="#FFB900" />
 
     <TextView
         android:id="@+id/txtIngredientName"

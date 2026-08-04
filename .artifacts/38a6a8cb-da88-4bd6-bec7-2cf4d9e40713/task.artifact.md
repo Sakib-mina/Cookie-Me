@@ -1,0 +1,23 @@
+# Tasks: Unified History (Recipes & Gifts) Implementation
+
+- [ ] Data & Logic Setup
+    - [ ] Update `Nodes.kt` with `GIFT_HISTORY` constant
+    - [ ] Create `GiftHistoryModel.kt`
+    - [ ] Update `AuthRepository.kt`:
+        - [ ] Log gift in `giftCoins`
+        - [ ] Add `getGiftHistory` flow
+    - [ ] Update `AuthViewModel.kt`:
+        - [ ] Add `giftHistory` StateFlow
+        - [ ] Add `fetchGiftHistory()`
+- [ ] UI Refactoring
+    - [ ] Update `fragment_history.xml`:
+        - [ ] Remove top section (profile, coins, top-up)
+        - [ ] Add segmented toggle (Recipes/Gifts)
+    - [ ] Create `item_gift_history.xml` (Premium Card)
+    - [ ] Update `HistoryAdapter.kt` (Multi-type support)
+    - [ ] Update `HistoryFragment.kt`:
+        - [ ] Implement toggle logic
+        - [ ] Observe and display both data sets
+- [ ] Final Verification
+    - [ ] Build & Run
+    - [ ] Test Gifting & Logging

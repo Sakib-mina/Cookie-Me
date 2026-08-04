@@ -76,7 +76,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="TOP UP"
-                        android:textColor="#A678FF"
+                        android:textColor="#FFB900"
                         android:textSize="@dimen/_8ssp"
                         android:textStyle="bold"
                         tools:ignore="HardcodedText" />
@@ -243,7 +243,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
-                    android:indeterminateTint="#A678FF"
+                    android:indeterminateTint="#FFB900"
                     android:visibility="gone" />
 
                 <TextView

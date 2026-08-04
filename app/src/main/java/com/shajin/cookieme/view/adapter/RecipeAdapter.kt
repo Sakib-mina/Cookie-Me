@@ -51,7 +51,7 @@ class RecipeAdapter(
             val loader = CircularProgressDrawable(holder.itemView.context).apply {
                 strokeWidth = 5f
                 centerRadius = 30f
-                setColorSchemeColors(Color.parseColor("#A678FF"))
+                setColorSchemeColors(Color.parseColor("#FFB900"))
                 start()
             }
 

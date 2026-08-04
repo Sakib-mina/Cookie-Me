@@ -61,7 +61,7 @@
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="@dimen/_130sdp"
-            app:cardBackgroundColor="#A678FF"
+            app:cardBackgroundColor="#FFB900"
             app:cardCornerRadius="@dimen/_24sdp"
             app:cardElevation="@dimen/_8sdp">
 
@@ -103,7 +103,7 @@
                     android:insetBottom="0dp"
                     android:text="Top Up"
                     android:textAllCaps="false"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     android:textSize="@dimen/_10ssp"
                     app:backgroundTint="#FFFFFF"
                     app:cornerRadius="@dimen/_20sdp"
@@ -177,9 +177,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -240,9 +240,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -303,9 +303,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -366,9 +366,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -429,9 +429,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -492,9 +492,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -505,9 +505,9 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="@dimen/_12sdp"
-            app:cardBackgroundColor="#1A1525"
+            app:cardBackgroundColor="#000000"
             app:cardCornerRadius="@dimen/_16sdp"
-            app:strokeColor="#A678FF"
+            app:strokeColor="#FFB900"
             app:strokeWidth="@dimen/_1sdp">
 
             <LinearLayout
@@ -544,7 +544,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Price: $3.02 (Value Deal)"
-                        android:textColor="#A678FF"
+                        android:textColor="#FFB900"
                         android:textSize="@dimen/_10ssp"
                         tools:ignore="HardcodedText" />
                 </LinearLayout>
@@ -553,7 +553,7 @@
                     android:id="@+id/btn320coins"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:backgroundTint="#A678FF"
+                    android:backgroundTint="#FFB900"
                     android:text="Buy"
                     android:textColor="#FFFFFF"
                     app:cornerRadius="@dimen/_10sdp"
@@ -616,9 +616,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -679,9 +679,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -742,9 +742,9 @@
                     android:layout_height="wrap_content"
                     android:backgroundTint="#252525"
                     android:text="Buy"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     app:cornerRadius="@dimen/_10sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="@dimen/_1sdp"
                     tools:ignore="HardcodedText" />
             </LinearLayout>

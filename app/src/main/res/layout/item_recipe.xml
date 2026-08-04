@@ -40,7 +40,7 @@
             app:cardElevation="0dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            app:strokeColor="#40A678FF"
+            app:strokeColor="#40FFB900"
             app:strokeWidth="1dp">
 
             <LinearLayout
@@ -80,11 +80,11 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="@dimen/_12sdp"
             android:layout_marginTop="@dimen/_12sdp"
-            android:background="#1A0A33"
+            android:background="#1E1E1E"
             android:paddingHorizontal="@dimen/_8sdp"
             android:paddingVertical="@dimen/_2sdp"
             android:text="BREAKFAST"
-            android:textColor="#A678FF"
+            android:textColor="#FFB900"
             android:textSize="@dimen/_7ssp"
             android:textStyle="bold"
             app:layout_constraintStart_toStartOf="parent"
@@ -169,7 +169,7 @@
                 android:layout_width="@dimen/_20sdp"
                 android:layout_height="@dimen/_20sdp"
                 android:src="@drawable/ic_favorite"
-                app:tint="#A678FF"
+                app:tint="#FFB900"
                 tools:ignore="ContentDescription" />
 
         </LinearLayout>

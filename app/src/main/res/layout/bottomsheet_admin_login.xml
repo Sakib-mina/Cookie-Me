@@ -18,10 +18,10 @@
             android:layout_width="@dimen/_70sdp"
             android:layout_height="@dimen/_70sdp"
             android:layout_marginBottom="@dimen/_24sdp"
-            app:cardBackgroundColor="#1A1525"
+            app:cardBackgroundColor="#1E1E1E"
             app:cardCornerRadius="@dimen/_20sdp"
             app:cardElevation="0dp"
-            app:strokeColor="#A678FF"
+            app:strokeColor="#FFB900"
             app:strokeWidth="@dimen/_1sdp">
 
             <ImageView
@@ -72,7 +72,7 @@
                     android:layout_height="wrap_content"
                     android:letterSpacing="0.1"
                     android:text="EMAIL ADDRESS"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     android:textSize="@dimen/_9ssp"
                     android:textStyle="bold"
                     tools:ignore="HardcodedText" />
@@ -97,7 +97,7 @@
                     android:layout_marginTop="@dimen/_16sdp"
                     android:letterSpacing="0.1"
                     android:text="PASSWORD"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     android:textSize="@dimen/_9ssp"
                     android:textStyle="bold"
                     tools:ignore="HardcodedText" />
@@ -125,7 +125,7 @@
                     android:textColor="#FFFFFF"
                     android:textSize="@dimen/_12ssp"
                     android:textStyle="bold"
-                    app:backgroundTint="#A678FF"
+                    app:backgroundTint="#FFB900"
                     app:cornerRadius="@dimen/_12sdp"
                     app:elevation="@dimen/_4sdp"
                     tools:ignore="HardcodedText,VisualLintButtonSize" />

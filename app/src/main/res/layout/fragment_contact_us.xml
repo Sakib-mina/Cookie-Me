@@ -73,7 +73,7 @@
                 app:cardBackgroundColor="#161616"
                 app:cardCornerRadius="24dp"
                 app:cardElevation="4dp"
-                app:rippleColor="#26A678FF"
+                app:rippleColor="#26FFB900"
                 app:strokeColor="#1AFFFFFF"
                 app:strokeWidth="1dp">
 
@@ -86,11 +86,11 @@
                     <com.google.android.material.imageview.ShapeableImageView
                         android:layout_width="56dp"
                         android:layout_height="56dp"
-                        android:background="#231F2E"
+                        android:background="#1E1E1E"
                         android:padding="14dp"
                         android:src="@android:drawable/ic_dialog_email"
                         app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Large"
-                        app:tint="#A678FF" />
+                        app:tint="#FFB900" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -127,7 +127,7 @@
                         android:layout_height="20dp"
                         android:alpha="0.3"
                         android:src="@drawable/ic_right_arrow"
-                        app:tint="#A855F7"
+                        app:tint="#FFB900"
                         tools:ignore="ContentDescription,ImageContrastCheck" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
@@ -142,7 +142,7 @@
                 app:cardBackgroundColor="#161616"
                 app:cardCornerRadius="24dp"
                 app:cardElevation="4dp"
-                app:rippleColor="#26A678FF"
+                app:rippleColor="#26FFB900"
                 app:strokeColor="#1AFFFFFF"
                 app:strokeWidth="1dp">
 
@@ -155,11 +155,11 @@
                     <com.google.android.material.imageview.ShapeableImageView
                         android:layout_width="56dp"
                         android:layout_height="56dp"
-                        android:background="#231F2E"
+                        android:background="#1E1E1E"
                         android:padding="14dp"
                         android:src="@android:drawable/ic_menu_call"
                         app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Large"
-                        app:tint="#A678FF" />
+                        app:tint="#FFB900" />
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -196,7 +196,7 @@
                         android:layout_height="20dp"
                         android:alpha="0.3"
                         android:src="@drawable/ic_right_arrow"
-                        app:tint="#A855F7"
+                        app:tint="#FFB900"
                         tools:ignore="ContentDescription,ImageContrastCheck" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>

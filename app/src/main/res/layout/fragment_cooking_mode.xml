@@ -17,7 +17,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Step 1 of 5"
-        android:textColor="#A678FF"
+        android:textColor="#FFB900"
         android:textStyle="bold"
         tools:ignore="HardcodedText" />
 
@@ -26,7 +26,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        app:indicatorColor="#A678FF"
+        app:indicatorColor="#FFB900"
         app:trackColor="#252525" />
 
     <TextView
@@ -55,7 +55,7 @@
             android:layout_marginEnd="8dp"
             android:layout_weight="1"
             android:text="BACK"
-            app:strokeColor="#A678FF"
+            app:strokeColor="#FFB900"
             tools:ignore="HardcodedText,TextContrastCheck,VisualLintButtonSize" />
 
         <com.google.android.material.button.MaterialButton
@@ -64,7 +64,9 @@
             android:layout_height="60dp"
             android:layout_weight="2"
             android:text="NEXT"
-            app:backgroundTint="#A678FF"
+            android:layout_marginStart="0dp"
+            android:textColor="@color/white"
+            app:backgroundTint="#FFB900"
             tools:ignore="HardcodedText,TextContrastCheck,VisualLintButtonSize" />
 
     </LinearLayout>

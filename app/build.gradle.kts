@@ -16,8 +16,8 @@ android {
         applicationId = "com.shajin.cookieme"
         minSdk = 24
         targetSdk = 36
-        versionCode = 5
-        versionName = "2.2"
+        versionCode = 6
+        versionName = "3.1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -79,7 +79,7 @@ dependencies {
     implementation("com.google.android.gms:play-services-auth:21.2.0")
     implementation("androidx.core:core-splashscreen:1.0.1")
 
-    implementation("com.android.billingclient:billing-ktx:6.2.0")
+    implementation("com.android.billingclient:billing-ktx:8.0.0")
 
     //ssp sdp
     implementation("com.intuit.ssp:ssp-android:1.1.1")

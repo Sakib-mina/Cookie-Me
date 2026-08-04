@@ -22,7 +22,7 @@ class DashboardActivity : AppCompatActivity() {
 
         WindowCompat.setDecorFitsSystemWindows(window, true)
 
-        window.statusBarColor = ContextCompat.getColor(this, R.color.purple_main)
+        window.statusBarColor = ContextCompat.getColor(this, R.color.black_bg)
         val windowInsetsController = WindowCompat.getInsetsController(window, window.decorView)
         windowInsetsController.isAppearanceLightStatusBars = false
 

@@ -48,6 +48,12 @@
             app:destination="@id/recipeDetailsFragment" />
     </fragment>
     <fragment
+        android:id="@+id/giftFragment"
+        android:name="com.shajin.cookieme.view.ui.dashboard.GiftFragment"
+        android:label="fragment_gift"
+        tools:layout="@layout/fragment_gift" >
+    </fragment>
+    <fragment
         android:id="@+id/profileFragment"
         android:name="com.shajin.cookieme.view.ui.dashboard.ProfileFragment"
         android:label="fragment_profile"

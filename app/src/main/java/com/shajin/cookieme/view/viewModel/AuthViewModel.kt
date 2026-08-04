@@ -8,6 +8,7 @@ import com.shajin.cookieme.data.repository.AuthRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 import javax.inject.Inject
 
@@ -28,8 +29,33 @@ class AuthViewModel @Inject constructor(
     private val _userCoins = MutableStateFlow(0)
     val userCoins: StateFlow<Int> = _userCoins
 
+    private val _giftState = MutableStateFlow<Resource<Unit>>(Resource.Idle)
+    val giftState: StateFlow<Resource<Unit>> = _giftState
+
+    private val _giftHistory = MutableStateFlow<Resource<List<com.shajin.cookieme.data.model.GiftHistoryModel>>>(Resource.Idle)
+    val giftHistory = _giftHistory.asStateFlow()
+
     init {
         _currentUser.value = repository.getCurrentUser()
+    }
+
+    fun fetchGiftHistory() {
+        val user = repository.getCurrentUser() ?: return
+        viewModelScope.launch {
+            _giftHistory.value = Resource.Loading()
+            repository.getGiftHistory(user.uid).collect { _giftHistory.value = it }
+        }
+    }
+
+    fun giftCoins(email: String, amount: Int) {
+        viewModelScope.launch {
+            _giftState.value = Resource.Loading()
+            _giftState.value = repository.giftCoins(email, amount)
+        }
+    }
+
+    fun resetGiftState() {
+        _giftState.value = Resource.Idle
     }
 
     fun updateUserCoins(newAmount: Int) {

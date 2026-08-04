@@ -28,7 +28,7 @@
                 <View
                     android:layout_width="@dimen/_4sdp"
                     android:layout_height="@dimen/_24sdp"
-                    android:background="#A678FF" />
+                    android:background="#FFB900" />
 
                 <LinearLayout
                     android:layout_width="wrap_content"
@@ -90,7 +90,7 @@
                             style="@style/Widget.MaterialComponents.Button.Icon"
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:backgroundTint="#A678FF"
+                            android:backgroundTint="#FFB900"
                             android:text="Upload Cover"
                             android:textColor="#FFFFFF"
                             app:cornerRadius="@dimen/_10sdp"
@@ -120,7 +120,7 @@
                 app:boxCornerRadiusBottomStart="@dimen/_12sdp"
                 app:boxCornerRadiusTopEnd="@dimen/_12sdp"
                 app:boxCornerRadiusTopStart="@dimen/_12sdp"
-                app:boxStrokeColor="#A678FF"
+                app:boxStrokeColor="#FFB900"
                 app:hintTextColor="#FFFFFF"
                 tools:ignore="HardcodedText">
 
@@ -169,7 +169,7 @@
                             android:id="@+id/spinnerCategory"
                             android:layout_width="match_parent"
                             android:layout_height="@dimen/_30sdp"
-                            android:backgroundTint="#A678FF"
+                            android:backgroundTint="#FFB900"
                             android:popupBackground="#151515"
                             android:theme="@style/ThemeOverlay.AppCompat.Dark"
                             tools:ignore="TouchTargetSizeCheck" />
@@ -204,7 +204,7 @@
                             android:id="@+id/spinnerDifficulty"
                             android:layout_width="match_parent"
                             android:layout_height="@dimen/_30sdp"
-                            android:backgroundTint="#A678FF"
+                            android:backgroundTint="#FFB900"
                             android:popupBackground="#151515"
                             android:theme="@style/ThemeOverlay.AppCompat.Dark"
                             tools:ignore="TouchTargetSizeCheck" />
@@ -231,7 +231,7 @@
                     app:boxCornerRadiusBottomStart="@dimen/_12sdp"
                     app:boxCornerRadiusTopEnd="@dimen/_12sdp"
                     app:boxCornerRadiusTopStart="@dimen/_12sdp"
-                    app:boxStrokeColor="#A678FF"
+                    app:boxStrokeColor="#FFB900"
                     app:hintTextColor="#80FFFFFF"
                     tools:ignore="HardcodedText">
 
@@ -256,7 +256,7 @@
                     app:boxCornerRadiusBottomStart="@dimen/_12sdp"
                     app:boxCornerRadiusTopEnd="@dimen/_12sdp"
                     app:boxCornerRadiusTopStart="@dimen/_12sdp"
-                    app:boxStrokeColor="#A678FF"
+                    app:boxStrokeColor="#FFB900"
                     app:hintTextColor="#80FFFFFF"
                     tools:ignore="HardcodedText">
 
@@ -275,9 +275,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_16sdp"
-                app:cardBackgroundColor="#1A0A33"
+                app:cardBackgroundColor="#1E1E1E"
                 app:cardCornerRadius="@dimen/_12sdp"
-                app:strokeColor="#40A678FF"
+                app:strokeColor="#40FFB900"
                 app:strokeWidth="1dp">
 
                 <RelativeLayout
@@ -315,7 +315,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Unlock with coins"
-                            android:textColor="#A678FF"
+                            android:textColor="#FFB900"
                             android:textSize="@dimen/_8ssp"
                             tools:ignore="HardcodedText" />
                     </LinearLayout>
@@ -326,7 +326,7 @@
                         android:layout_height="wrap_content"
                         android:layout_alignParentEnd="true"
                         android:layout_centerVertical="true"
-                        app:thumbTint="#A678FF"
+                        app:thumbTint="#FFB900"
                         app:trackTint="#30FFFFFF" />
                 </RelativeLayout>
             </com.google.android.material.card.MaterialCardView>
@@ -354,7 +354,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="+ Add Item"
-                    android:textColor="#A678FF"
+                    android:textColor="#FFB900"
                     android:textStyle="bold"
                     tools:ignore="HardcodedText" />
             </LinearLayout>
@@ -376,7 +376,7 @@
                 app:boxCornerRadiusBottomStart="@dimen/_12sdp"
                 app:boxCornerRadiusTopEnd="@dimen/_12sdp"
                 app:boxCornerRadiusTopStart="@dimen/_12sdp"
-                app:boxStrokeColor="#A678FF"
+                app:boxStrokeColor="#FFB900"
                 app:hintTextColor="#80FFFFFF"
                 tools:ignore="HardcodedText">
 
@@ -407,7 +407,7 @@
                 android:textColor="#FFFFFF"
                 android:textSize="@dimen/_14ssp"
                 android:textStyle="bold"
-                app:backgroundTint="#A678FF"
+                app:backgroundTint="#90CAF9"
                 app:cornerRadius="@dimen/_14sdp"
                 app:elevation="@dimen/_4sdp"
                 app:icon="@android:drawable/ic_menu_send"

@@ -17,7 +17,7 @@
         app:boxCornerRadiusBottomStart="@dimen/_10sdp"
         app:boxCornerRadiusTopEnd="@dimen/_10sdp"
         app:boxCornerRadiusTopStart="@dimen/_10sdp"
-        app:boxStrokeColor="#A678FF"
+        app:boxStrokeColor="#FFB900"
         app:hintEnabled="false">
 
         <com.google.android.material.textfield.TextInputEditText

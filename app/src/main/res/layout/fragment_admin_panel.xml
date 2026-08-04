@@ -48,9 +48,9 @@
                     android:layout_height="wrap_content"
                     android:layout_marginEnd="@dimen/_6sdp"
                     android:layout_weight="1"
-                    app:cardBackgroundColor="#1A1525"
+                    app:cardBackgroundColor="#1E1E1E"
                     app:cardCornerRadius="@dimen/_12sdp"
-                    app:strokeColor="#A678FF"
+                    app:strokeColor="#FFB900"
                     app:strokeWidth="1dp">
 
                     <LinearLayout
@@ -63,7 +63,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:text="Total Recipes"
-                            android:textColor="#A678FF"
+                            android:textColor="#FFB900"
                             android:textSize="@dimen/_9ssp"
                             tools:ignore="HardcodedText" />
 
@@ -123,7 +123,7 @@
                 app:boxCornerRadiusBottomStart="@dimen/_12sdp"
                 app:boxCornerRadiusTopEnd="@dimen/_12sdp"
                 app:boxCornerRadiusTopStart="@dimen/_12sdp"
-                app:boxStrokeColor="#A678FF"
+                app:boxStrokeColor="#FFB900"
                 app:boxStrokeWidth="0dp"
                 app:boxStrokeWidthFocused="1dp"
                 app:hintEnabled="false"
@@ -170,7 +170,7 @@
         android:layout_marginEnd="@dimen/_16sdp"
         android:layout_marginBottom="@dimen/_42sdp"
         android:src="@android:drawable/ic_input_add"
-        app:backgroundTint="#A678FF"
+        app:backgroundTint="#FFB900"
         app:tint="#FFFFFF"
         tools:ignore="ClassNameCheck,ContentDescription,SpeakableTextPresentCheck,SpeakableTextPresentCheck" />
 

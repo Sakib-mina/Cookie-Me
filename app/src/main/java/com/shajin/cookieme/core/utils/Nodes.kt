@@ -31,4 +31,5 @@ object Nodes {
      *      └── profileImage
      */
     const val USER = "User"
+    const val GIFT_HISTORY = "GiftHistory"
 }

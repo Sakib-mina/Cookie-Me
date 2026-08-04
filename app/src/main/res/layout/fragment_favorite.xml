@@ -24,7 +24,7 @@
             <View
                 android:layout_width="@dimen/_4sdp"
                 android:layout_height="@dimen/_24sdp"
-                android:background="#A678FF" />
+                android:background="#FFB900" />
 
             <LinearLayout
                 android:layout_width="wrap_content"
@@ -78,7 +78,7 @@
             android:alpha="0.3"
             android:importantForAccessibility="no"
             android:src="@drawable/ic_favorite"
-            app:tint="#A678FF"
+            app:tint="#FFB900"
             tools:ignore="ContentDescription" />
 
         <TextView
@@ -106,7 +106,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
-        android:indeterminateTint="#A678FF"
+        android:indeterminateTint="#FFB900"
         android:visibility="gone" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

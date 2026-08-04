@@ -3,9 +3,15 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="purple_main">#A855F7</color>
-    <color name="dark_bg">#0F0B14</color>
+    <color name="yellow_primary">#FFB900</color>
+    <color name="black_bg">#000000</color>
+    <color name="dark_surface">#121212</color>
+
+    <color name="purple_main">@color/yellow_primary</color>
+    <color name="blue_primary">@color/yellow_primary</color>
+    <color name="blue_light">@color/yellow_primary</color>
+    <color name="dark_bg">@color/black_bg</color>
     <color name="gray_text">#B3B3B3</color>
-    <color name="input_bg">#1E1B24</color>
+    <color name="input_bg">#1E1E1E</color>
 
 </resources>

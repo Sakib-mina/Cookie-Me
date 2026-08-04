@@ -54,7 +54,7 @@
             android:layout_marginStart="@dimen/_12sdp"
             android:alpha="0.8"
             android:text="DINNER"
-            android:textColor="#A678FF"
+            android:textColor="#FFB900"
             android:textSize="@dimen/_9ssp"
             android:textStyle="bold"
             app:layout_constraintStart_toEndOf="@id/imageContainer"
